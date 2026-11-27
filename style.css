@@ -729,3 +729,12 @@ p {
   height: auto;
 }
 }
+
+/* ThreatFeed uses the shared app-page layout and existing website palette. */
+.threatfeed-banner { height: auto; object-fit: contain; }
+.threatfeed-screenshot { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto 24px; border-radius: 16px; }
+.threatfeed-policy-nav { display: flex; flex-wrap: wrap; gap: 14px 22px; margin-bottom: 28px; }
+.dropdown-menu { max-height: min(65vh, 34rem); overflow-y: auto; overscroll-behavior: contain; }
+@media (max-width: 760px) {
+  .nav-links { max-height: calc(100dvh - 78px); overflow-y: auto; overscroll-behavior: contain; }
+}
