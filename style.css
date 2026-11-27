@@ -743,3 +743,14 @@ p {
 .appnixly-banner { height: auto; object-fit: contain; }
 .appnixly-screenshot { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto 24px; border-radius: 16px; }
 .appnixly-policy-nav { display: flex; flex-wrap: wrap; gap: 14px 22px; margin-bottom: 28px; }
+
+/* Rutify retains the shared AppsByLogik layout and uses uncropped app artwork. */
+.rutify-banner { height: auto; object-fit: contain; }
+.rutify-coming-soon { margin-top: 20px; }
+.rutify-connection { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 340px); align-items: start; gap: 48px; }
+.rutify-connection .section-head { text-align: left; }
+.rutify-screenshot-link { display: block; width: 100%; max-width: 320px; margin: 0 auto; }
+.rutify-screenshot { display: block; width: 100%; height: auto; border-radius: 16px; }
+.rutify-policy-nav { display: flex; flex-wrap: wrap; gap: 14px 22px; margin-bottom: 28px; }
+@media (max-width: 760px) { .rutify-connection { grid-template-columns: minmax(0, 1fr); gap: 24px; } }
+.rutify-page .page-hero .eyebrow, .rutify-page .page-hero .learn { color: #74dffc; }
