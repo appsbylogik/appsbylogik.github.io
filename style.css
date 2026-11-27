@@ -762,3 +762,7 @@ p {
 .storageducky-policy-nav { display: flex; flex-wrap: wrap; gap: 14px 22px; margin-bottom: 28px; }
 .storageducky-policy-content { overflow-wrap: anywhere; }
 @media (max-width: 640px) { .storageducky-screenshots { grid-template-columns: 1fr; } }
+
+/* Real Rutify screenshots keep their full app content below the phone status bar. */
+.rutify-gallery .rutify-screenshot-link { margin-bottom: 24px; }
+.rutify-gallery-note { margin-top: 28px; }
