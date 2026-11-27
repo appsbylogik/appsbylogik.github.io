@@ -754,3 +754,11 @@ p {
 .rutify-policy-nav { display: flex; flex-wrap: wrap; gap: 14px 22px; margin-bottom: 28px; }
 @media (max-width: 760px) { .rutify-connection { grid-template-columns: minmax(0, 1fr); gap: 24px; } }
 .rutify-page .page-hero .eyebrow, .rutify-page .page-hero .learn { color: #74dffc; }
+
+/* StorageDucky assets retain the shared AppsByLogik page design. */
+.storageducky-banner { height: auto; object-fit: contain; }
+.storageducky-screenshots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.storageducky-screenshot { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto 24px; border-radius: 16px; }
+.storageducky-policy-nav { display: flex; flex-wrap: wrap; gap: 14px 22px; margin-bottom: 28px; }
+.storageducky-policy-content { overflow-wrap: anywhere; }
+@media (max-width: 640px) { .storageducky-screenshots { grid-template-columns: 1fr; } }
