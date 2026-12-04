@@ -15,6 +15,22 @@
   color: #67e8f9;
 }
 
+.trailfit-policy-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  margin-bottom: 36px;
+}
+
+.trailfit-page .policy-content > section {
+  margin-top: 48px;
+  scroll-margin-top: 110px;
+}
+
+.trailfit-page .policy-content h3 {
+  margin-top: 28px;
+}
+
 .trailfit-gallery a {
   display: block;
   max-width: 270px;
