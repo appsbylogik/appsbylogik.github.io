@@ -766,3 +766,9 @@ p {
 /* Real Rutify screenshots keep their full app content below the phone status bar. */
 .rutify-gallery .rutify-screenshot-link { margin-bottom: 24px; }
 .rutify-gallery-note { margin-top: 28px; }
+
+/* CentTrace uses the shared website palette, cards, and typography. */
+.centtrace-banner { height: auto; object-fit: contain; }
+.centtrace-screenshot { display: block; width: 100%; max-width: 280px; height: auto; margin: 0 auto 24px; border-radius: 16px; }
+.app-grid.centtrace-screens { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 640px) { .app-grid.centtrace-screens { grid-template-columns: 1fr; } }
