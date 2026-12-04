@@ -1,5 +1,6 @@
 /* Jotnexa retains the shared AppsByLogik layout. */
 .jotnexa-banner { height: auto; object-fit: contain; }
+.jotnexa-page .page-hero .learn, .jotnexa-page .page-hero .eyebrow { color: #67e8f9; }
 .jotnexa-links, .jotnexa-policy-nav { display: flex; flex-wrap: wrap; gap: 16px 24px; }
 .jotnexa-links { margin-top: 24px; }
 .jotnexa-policy-nav { margin-bottom: 36px; }
@@ -14,3 +15,4 @@
 .jotnexa-page .policy-content h3 { margin-top: 28px; }
 @media (min-width: 601px) and (max-width: 900px) { .jotnexa-gallery { grid-template-columns: repeat(2, minmax(0,1fr)); } }
 @media (max-width: 520px) { .jotnexa-page .app-page-title { flex-direction: row; align-items: center; } .jotnexa-page .app-page-title h1 { margin-bottom: 0; } }
+
