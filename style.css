@@ -772,3 +772,9 @@ p {
 .centtrace-screenshot { display: block; width: 100%; max-width: 280px; height: auto; margin: 0 auto 24px; border-radius: 16px; }
 .app-grid.centtrace-screens { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (max-width: 640px) { .app-grid.centtrace-screens { grid-template-columns: 1fr; } }
+.centtrace-policy-nav { display: flex; flex-wrap: wrap; gap: 14px 22px; margin-bottom: 28px; }
+
+/* All-in-one policy pages preserve the shared website typography and palette. */
+.policy-section-title { scroll-margin-top: 110px; }
+.combined-policy-section { margin-top: 42px; padding-top: 32px; border-top: 1px solid var(--line); }
+.combined-policy-section > .policy-section-title { margin-top: 0; }
