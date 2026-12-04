@@ -1,0 +1,32 @@
+.trailfit-page .trailfit-banner {
+  height: auto;
+  aspect-ratio: 1024 / 500;
+}
+
+.trailfit-page .featured-image-wrap {
+  max-width: 1024px;
+}
+
+.trailfit-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-top: 20px;
+}
+
+.trailfit-page .trailfit-links .learn {
+  color: #b6e56d;
+}
+
+.trailfit-gallery a {
+  display: block;
+  max-width: 270px;
+  margin: 0 auto 20px;
+}
+
+.trailfit-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
