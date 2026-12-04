@@ -1,0 +1,16 @@
+/* Jotnexa retains the shared AppsByLogik layout. */
+.jotnexa-banner { height: auto; object-fit: contain; }
+.jotnexa-links, .jotnexa-policy-nav { display: flex; flex-wrap: wrap; gap: 16px 24px; }
+.jotnexa-links { margin-top: 24px; }
+.jotnexa-policy-nav { margin-bottom: 36px; }
+.jotnexa-screenshot { display: block; width: 100%; max-width: 270px; height: auto; margin: 0 auto 24px; border-radius: 18px; box-shadow: 0 8px 22px rgba(15,23,42,.12); }
+.jotnexa-theme-controls { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.jotnexa-theme-controls[hidden] { display: none; }
+.jotnexa-theme-controls button { font: inherit; font-size: 1rem; font-weight: 800; padding: 12px 22px; border: 1px solid #6243d8; border-radius: 999px; color: #5032bb; background: white; cursor: pointer; }
+.jotnexa-theme-controls button[aria-pressed="true"] { background: #6243d8; color: white; }
+.jotnexa-page a:focus-visible, .jotnexa-page button:focus-visible { outline: 3px solid #0891b2; outline-offset: 5px; }
+.jotnexa-gallery-note { text-align: center; margin-top: 28px; }
+.jotnexa-page .policy-content > section { scroll-margin-top: 110px; margin-top: 48px; }
+.jotnexa-page .policy-content h3 { margin-top: 28px; }
+@media (min-width: 601px) and (max-width: 900px) { .jotnexa-gallery { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 520px) { .jotnexa-page .app-page-title { flex-direction: row; align-items: center; } .jotnexa-page .app-page-title h1 { margin-bottom: 0; } }
