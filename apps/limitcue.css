@@ -1,0 +1,27 @@
+.limitcue-banner { height: auto; object-fit: contain; }
+.limitcue-page .page-hero .learn,
+.limitcue-page .page-hero .eyebrow { color: #67e8f9; }
+.limitcue-links,
+.limitcue-policy-nav { display: flex; flex-wrap: wrap; gap: 16px 24px; }
+.limitcue-links { margin-top: 24px; }
+.limitcue-policy-nav { margin-bottom: 36px; }
+.limitcue-screenshot {
+  display: block;
+  width: 100%;
+  max-width: 270px;
+  height: auto;
+  margin: 0 auto 24px;
+  border-radius: 18px;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, .12);
+}
+.limitcue-page a:focus-visible,
+.limitcue-page button:focus-visible { outline: 3px solid #0891b2; outline-offset: 5px; }
+.limitcue-page .policy-content > section { scroll-margin-top: 110px; margin-top: 48px; }
+.limitcue-page .policy-content h3 { margin-top: 28px; }
+@media (min-width: 601px) and (max-width: 900px) {
+  .limitcue-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .limitcue-page .app-page-title { flex-direction: row; align-items: center; }
+  .limitcue-page .app-page-title h1 { margin-bottom: 0; }
+}
